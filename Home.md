@@ -13,8 +13,6 @@ Currently, this project is in its early development and testing phase. Many mech
 
 The Occultist is a high-risk, high-reward spellcaster. She possesses an immense mana pool (starting with 100 Mana) but has incredibly low vitality (only 30 HP). She relies entirely on precise positioning and overwhelming magic to survive, and can innately open Town Portals without scrolls.
 
-👉 [[Click here to view the full Occultist Wiki page|Occultist]]
-
 🎭 The Witch Doctor (巫医) - In Concept
 A dark hybrid of melee and magic. Utilizing ethereal and soul-based mechanics, the Witch Doctor is designed to weave dark magic with close-quarters combat, bringing a unique playstyle to the dungeon.
 
