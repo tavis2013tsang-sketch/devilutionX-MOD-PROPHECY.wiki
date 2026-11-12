@@ -2,6 +2,13 @@
 "A shaman from the deep swamps, commanding the dead not as servants, but as weapons."
 
 📖 Overview (职业简介)
+🌍 Lore & Background (背景故事)
+卡巴鲁 (Kabar) - The Swamp Shaman
+
+🇬🇧 英文设定
+Kabar, a mysterious Witch Doctor hailing from the ancient jungles of South Africa. Unlike the native spellcasters of Sanctuary, he commands primal and lethal voodoo and soul magic.
+
+To Kabar, the cold, damp, and rotting catacombs beneath the Cathedral are strikingly similar to his homeland. The gruesome corpses, the groundwater seeping through the stone, and the scent of death in the air are all deeply familiar to him. The dungeon is not a prison, but rather the perfect garden for him to cultivate his "Flesh Wall" and unleash his swamp curses.
 Unlike the traditional Necromancer who studies the balance of life and death, the Witch Doctor is a savage shaman and Maya-esque sorcerer from the dark, forgotten swamps. He practices primal voodoo and soul magic, blending dark curses with brutal close-quarters combat. To the Witch Doctor, the dead are not an army to be commanded—they are merely raw materials to be weaponized.
 
 ⚙️ Core Mechanics & Playstyle (核心机制与玩法)
