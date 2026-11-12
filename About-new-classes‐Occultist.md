@@ -3,6 +3,11 @@
 "A master of devastating magic, sacrificing physical resilience for ultimate arcane supremacy."
 
 📖 Overview (职业简介)
+📜 珊卡 (Shanka)
+
+Shanka, an extraordinary and defiant spellcaster. She is immensely powerful, to the point where she can choose to hold absolute disdain for anything, or to value it with profound regard.
+
+Her exceptional mastery of magic stems from near-suicidal magical practices. Upon hearing rumors of Tristram, she opened a magic portal and arrived here. To her, this is simply a perfect opportunity to test her magical prowess.
 
 The Occultist is a highly specialized spellcaster who pushes her magical potential to the absolute limit, while leaving her physical body incredibly frail.
 
