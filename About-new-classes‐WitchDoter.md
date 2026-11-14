@@ -1,5 +1,7 @@
 🎭 The Witch Doctor (巫医)
 "A shaman from the deep swamps, commanding the dead not as servants, but as weapons."
+<img width="2200" height="943" alt="male_witchdoctor" src="https://github.com/user-attachments/assets/049a7e24-6362-46aa-a7a8-6a83e804df5e" />
+
 
 📖 Overview (职业简介)
 🌍 Lore & Background (背景故事)
