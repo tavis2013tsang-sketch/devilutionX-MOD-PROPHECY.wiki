@@ -1,5 +1,5 @@
 🔮 The Occultist (秘术师)
-![Uploading female_occultist.png…]()
+<img width="1809" height="763" alt="female_occultist" src="https://github.com/user-attachments/assets/864e249b-99f5-4ebe-a8ab-9b3b560bf284" />
 
 "A master of devastating magic, sacrificing physical resilience for ultimate arcane supremacy."
 
